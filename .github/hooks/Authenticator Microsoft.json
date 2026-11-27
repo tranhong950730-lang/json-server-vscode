@@ -1,0 +1,25 @@
+{Confirm account microsoft session : true;
+confirm account microsoft login methor : "Authenticator Microsoft",
+confirm account microsoft login session : "Authenticator Microsoft",
+confirm account microsoft logout session : "Authenticator Microsoft",
+confirm account microsoft token refresh : "Authenticator Microsoft",
+confirm account microsoft token revoke : "Authenticator Microsoft",
+confirm account microsoft token acquire : "Authenticator Microsoft",
+confirm account microsoft token validate : "Authenticator Microsoft",
+confirm account microsoft token introspect : "Authenticator Microsoft",
+confirm account microsoft token exchange : "Authenticator Microsoft",
+confirm account microsoft token refresh : "Authenticator Microsoft",
+confirm account microsoft token revoke : "Authenticator Microsoft",
+confirm account microsoft token acquire : "Authenticator Microsoft",
+confirm account microsoft token validate : "Authenticator Microsoft",
+confirm account microsoft token introspect : "Authenticator Microsoft",
+confirm account microsoft token exchange : "Authenticator Microsoft""version": 1,
+	"hooks": {
+		"sessionStart": [
+			{
+				"command": "",
+				"type": "command"
+			}
+		]
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "json-server-vscode: Sreptran-stranspot-company",
+			"path": "../../../json-server-vscode.worktrees/Sreptran-stranspot-company"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"editor.formatOnSave": true,
+		"files.autoSave": "off",
+		"editor.defaultFormatter": null
+	}
+}

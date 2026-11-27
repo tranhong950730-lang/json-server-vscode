@@ -1,0 +1,12 @@
+.git
+.github
+.vscode
+.vscode-test
+node_modules
+out
+dist
+*.vsix
+npm-debug.log*
+.DS_Store
+.env
+.env.*

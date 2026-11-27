@@ -1,0 +1,8 @@
+{
+  "users": [
+    { "id": 1, "name": "Example user" }
+  ],
+  "posts": [
+    { "id": 1, "title": "Example post" }
+  ]
+}

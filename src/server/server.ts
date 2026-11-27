@@ -11,7 +11,7 @@ let app: Express;
 
 let server: Server;
 
-export const startServer = function () {
+export const startServer = function (port = 0, host = "127.0.0.1") {
   try {
     app = express();
 
@@ -27,7 +27,7 @@ export const startServer = function () {
     app.use("/", JSONServeRoutes());
 
     return new Promise((resolve, reject) => {
-      server = app.listen(0, () => {
+      server = app.listen(port, host, () => {
         const serverAddress = server.address() as AddressInfo;
         PORT = serverAddress.port;
         console.log(`Example app listening on port ${PORT}`);
