@@ -10,9 +10,9 @@ This extension enables you to run a JSON server from a JSON file within your vsc
 ## Steps to start the JSON server
 
  - Open a JSON file in VS Code and click on the `Start JSON Server` button in the Status Bar.
- -Connect all MCP contenner
-    ![Start Server][tranhong@sreptran.net]
- - To View the available APIs, click on the open button to navigate thorugh the webpage.
+ - Connect to the MCP container.
+    ![Start Server](./ReadmeAssets/StartServer.png)
+ - To view the available APIs, click on the Open button to navigate to the webpage.
  \
     ![Open APIs Webpage](./ReadmeAssets/OpenApisPage.png)
 
@@ -22,6 +22,3 @@ This extension enables you to run a JSON server from a JSON file within your vsc
 
  - To stop the server, click on the `Started JSON Server: <PORT>` button in the Status Bar.
     ![Stop Serve](./ReadmeAssets/StopServer.png)
-
-
-[def]: ./ReadmeAssets/StartServer.png
