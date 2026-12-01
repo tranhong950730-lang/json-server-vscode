@@ -2,6 +2,7 @@
 {
 	"files.exclude": {
 		"**/node_modules/@types": true,
+		"**/node_modules/**/@types/**": true,
 		"dist": false,
 		"out": false
 	},
