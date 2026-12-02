@@ -1,0 +1,8 @@
+#! 0-json-server-vscode-namespace.yaml
+# Generated code, do not edit
+apiVersion: v1
+kind: Namespace
+metadata:
+    name: json-server-vscode
+    labels:
+        com.docker.compose.project: json-server-vscode

@@ -1,0 +1,49 @@
+#! json-server-deployment.yaml
+# Generated code, do not edit
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+    name: json-server
+    namespace: json-server-vscode
+    labels:
+        com.docker.compose.project: json-server-vscode
+        com.docker.compose.service: json-server
+spec:
+    replicas: 1
+    selector:
+        matchLabels:
+            com.docker.compose.project: json-server-vscode
+            com.docker.compose.service: json-server
+    strategy:
+        type: Recreate
+    template:
+        metadata:
+            labels:
+                com.docker.compose.project: json-server-vscode
+                com.docker.compose.service: json-server
+                com.docker.compose.network.default: "true"
+        spec:
+            restartPolicy: unless-stopped
+            containers:
+                - name: json-server
+                  image: json-server-vscode-json-server
+                  imagePullPolicy: IfNotPresent
+                  env:
+                    - name: DATA_FILE
+                      value: "/app/data/data.json"
+                    - name: HOST
+                      value: "0.0.0.0"
+                    - name: PORT
+                      value: "3000"
+                  ports:
+                    - name: json-serve-3000
+                      containerPort: 3000
+                  volumeMounts:
+                    - name: app-data-data-json
+                      mountPath: /app/data/data.json
+                      readOnly: true
+            volumes:
+                - name: app-data-data-json
+                  hostPath:
+                    path: /Users/angletran/Applications (Parallels)/json-server-vscode/data.json
+                  readOnly: true
